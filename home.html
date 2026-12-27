@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AD SCHOOL REGISTRATION Form</title>
+    <STYLE>
+        BODY {
+              background:linear-gradient(135deg, #1e3c72, #2a5298);
+              font-family: Arial,  sans-serif;
+              color:#1c3b5a;
+              margin: none;
+              padding: 40px 20px;
+        }
+        /*ATTRACTIVE  HEADER CONTAINER*/
+        .HEADER-box {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .school-name {
+            color: #ffd700; /* gold accent color */
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            text-shadow: 1px  1px 4px rgba(0,  0, 0, 0.5);
+        }
+        /*focus glow effect when typing*/
+    input :focus, textarea :focus {
+        border-color: #2a5298;
+        background-color: #ffffff;
+        outline: none;
+        box-shadow: 0  0   0 4px rgba(42, 82, 152, 0.15);
+    }
+    /*hover effect on inputs */
+    input [ type="text"]:hover
+     input [ type="date"]:hover
+      input [ type="tel"]:hover
+       input [ type="email"]:hover
+       select:hover,
+       textarea :hover {
+        border-color: #95a5a6;
+        background-color: #ffffff;
+       }
+        input [ type="text"],
+     input [ type="date"],
+      input [ type="tel"],
+       input [ type="email"],
+       select,
+       textarea {
+        width: 100%;
+        padding: 12px 14px ;
+        margin-top: 6px;
+        background-color: #f8fafc;
+        border: 1.5px solid #dce4ec;
+        box-sizing: border-box;
+        border-radius: 8px;
+        font-size: 14px;
+        color: #2c3e50;
+        font-family: inherit;
+        transition: all 0.25s ease;
+       }
+       /* styled pill badges for radio & checkboxes */
+       .option-pill {
+        display: inline-block;
+        background-color: #f1f5f9;
+        border: 1px solid #dce4ec;
+        padding: 5px 14px;
+        border-radius: 20px;
+        margin: 6px  8px 0  0;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 13px;
+        transition: all 0.2s ease;
+       }
+       .option-pill:hover {
+        background-color: #e2e8f0;
+        border-color: #2a5298;
+       }
+        h1 {
+            text-align: center;
+            font-size: 54px;
+            font-weight: 900;
+            text-transform: uppercase;
+            color: white;
+            letter-spacing: 4px;
+            margin: 0  0  10px  0;
+            background: linear-gradient(to bottom, #ffffff 40% , #ffe680 100%);
+            -webkit-background-clip:text;
+            -webkit-text-fill-color: transparent;
+fillter: drop-shadow( 0px 5px  8px rgba(0,  0, 0, 0.6));
+        }
+        hr {
+            border: 0;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #ffd700,  transparent);
+            margin: 0 auto 25px auto ; 
+            width: 260px;
+            border-radius: 2px;
+        }
+        form {
+            background-color: #ffffff;
+            max-width: 540px;
+            margin:  0auto;
+            padding: 35px 40px;
+            border-radius: 16px;
+            border-top: 6px  solid #ffd700;/* gold top border*/
+            box-shadow: 0  8px  20px  rgba(0,   0,  0, 0.4);
+            line-height: 2;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        input [type="text"], select,textarea{
+            width: 100%;
+            padding:10px ;
+            margin-top: 4px;
+            border: 1px solid #cccccc;
+            border-radius:6px ;
+            box-sizing: border-box;
+            font-size: 14px;
+            font-family: arial,  sans-serif;
+        }
+        input[type="text"]:focus  ,select :focus, textarea:focus{
+            border-color: #2a5298;
+            outline: none;
+            box-shadow: 0  0  6px rgba(42, 82, 152, 0.4);
+        }
+        input [type="radio"] {
+            margin-left: 10px;
+            margin-right: 4px;
+            transform: scale(1.1);
+        }
+input [type="submit"], input [type="reset"] {
+    background-color: #2a5298;
+    color:white;
+    border: none;
+    padding: 10px  22px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 15px;
+}
+input [type="submit"]:hover {
+    background-color: #1e3c72;
+}
+input[type="reset"] {
+    background-color: #d9534f;
+}
+input[type="reset"]:hover {
+    background-color: #b52b27;
+}
+input[type="radio"], input [type="checkbox"]  {
+    margin-right: 6px;
+    accent-color: #2a5298; /* colors the check/dot blue */
+    transform: scale(1.15);
+    cursor: pointer;
+}
+/*button container to align submit & reset evenly*/
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+         </STYLE> 
+</head>
+<body>
+    <div class="header box">
+         <div style="text-align: center;font-size: larger;color: #f1f5f9;"> AD SCHOOL</div></h2>
+        <h1>REGISTRATION FORM</h1>
+    
+
+<HR>
+<FORM>
+NAME:<INPUT TYPE="TEXT" placeholder="enter student name"> <BR><BR>
+Father name: <INPUT TYPE="TEXT" placeholder="enter father name"> <BR><BR>
+    mother name: <INPUT TYPE="TEXT" placeholder="enter mother name"> <BR><BR>
+        date of birth: <INPUT TYPE="date"> <BR><BR>
+AGE IN YEARS:
+<SELECT>
+<OPTION>1</OPTION>
+<OPTION>2</OPTION>
+<OPTION>3</OPTION>
+<OPTION>4</OPTION>
+<OPTION>5
+<OPTION>6
+<OPTION>7
+<OPTION>8
+<OPTION>9
+<OPTION>10
+<OPTION>11
+ <OPTION>12   
+<OPTION>13
+<OPTION>14
+<OPTION>15</OPTION>
+    <option>16</option>
+<option>17</option>
+<option>18</option>
+
+
+</SELECT>
+<BR>
+<BR>
+<label class="option pill"><INPUT TYPE="RADIO" NAME="GENDER"  value="MALE"> MALE </label>  
+    <label class="option pill"><INPUT TYPE="RADIO" NAME="GENDER" value="FEMALE">FEMALE</label><BR> <BR>
+
+        phone number:  <input  type="tel"  placeholder="enter mobile number"><br><br>
+        e mail id: <input type="email" placeholder="ENTER EMAIL ADDRESS"><br><BR>
+ADDRESS: <TEXTAREA ROWS ="4" COLS ="80"> </TEXTAREA> <BR>
+HOOBIES: <BR>
+<select>
+    <option>-- select  hobbies (optional)</option>
+<option>playing cricket
+<option>playing football
+<option>painting
+<option>reading books
+</select>
+ENROLL FOR CLASS:
+<SELECT>
+    <option>nursery</option>
+    <option >lkg</option>
+    <option >ukg</option>
+<OPTION>CLASS1
+<OPTION>CLASS2
+<OPTION>CLASS3
+<OPTION>CLASS4
+<OPTION>CLASS5
+<OPTION>CLASS6
+<OPTION>CLASS7
+<OPTION>CLASS8
+    <OPTION>CLASS9
+        <OPTION>CLASS10
+            <OPTION>CLASS11
+         <OPTION>CLASS12       
+</SELECT>
+<BR>
+<BR>
+    UPLOAD STUDENT PHOTO: <input type="file" accept="IMAGE*/"><BR><BR>
+        <div class="DECLARATION">
+            <input type="checkbox" > I HEREBY DECLARE THAT ABOVE INFORMATION IS TRUE AND CORRECT.
+        </div>
+        <div class="BUTTON-GROUP">
+<INPUT TYPE="reset"  VALUE="reset">
+<a href="/submit.html">SUBMIT</a>
+        </div>
+</FORM>
+</body>
+</html>
